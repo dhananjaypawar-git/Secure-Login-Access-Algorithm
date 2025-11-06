@@ -1,0 +1,68 @@
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Secure Login System</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label for="username">Username</label>
+      <input type="text" id="username" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" required>
+
+      <button type="button" onclick="loginUser()">Login</button>
+    </form>
+    <div id="loginMessage" class="message"></div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login - Secure Login System</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Login</h2>
+
+    <form id="loginForm">
+      <label for="username">Username</label>
+      <input type="text" id="username" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" required />
+
+      <button type="button" id="loginBtn">Login</button>
+    </form>
+
+    <div id="loginMessage" class="message" role="status" aria-live="polite"></div>
+
+    <!-- securitySection added — initially hidden -->
+    <section id="securitySection" class="hidden" aria-hidden="true">
+      <h3>Security check</h3>
+
+      <p id="questionText">Loading...</p>
+
+      <input id="answerInput" type="text" placeholder="Answer" />
+      <div style="margin-top:.5rem">
+        <button id="submitAnswerBtn" type="button">Submit</button>
+        <button id="refreshBtn" type="button">Refresh</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="login.js" defer></script>
+</body>
+</html>
+
+

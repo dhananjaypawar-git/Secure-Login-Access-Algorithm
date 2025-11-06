@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register - Secure Login System</title>
+  <link rel="stylesheet" href="register.css">
+</head>
+<body>
+  <div class="container">
+    <h2>User Registration</h2>
+    <form id="registerForm">
+      <!-- Step 1: User Info -->
+      <div class="step" id="step1">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="contact">Contact</label>
+        <input type="text" id="contact" required>
+
+        <label for="adhar">Aadhaar ID</label>
+        <input type="text" id="adhar" required>
+
+        <label for="regUsername">Username</label>
+        <input type="text" id="regUsername" required>
+
+        <label for="regPassword">Password</label>
+        <input type="password" id="regPassword" required>
+
+        <label for="regConfirm">Confirm Password</label>
+        <input type="password" id="regConfirm" required>
+
+        <button type="button" onclick="nextStep(2)">Next</button>
+      </div>
+
+      <!-- Step 2: Security Questions -->
+      <div class="step hidden" id="step2">
+        <h3>Set Security Questions</h3>
+        <div id="questionsContainer"></div>
+      </div>
+
+      <!-- Step 3: Allowed IPs -->
+      <div class="step hidden" id="step3">
+        <h3>Allowed IPs</h3>
+        <div id="ipList"></div>
+        <input type="text" id="newIp" placeholder="Enter IP (e.g. 192.168.1.1)">
+        <button type="button" onclick="addIp()">Add IP</button>
+        <button type="button" onclick="detectIp()">Use My Current IP</button>
+        <br><br>
+        <button type="button" onclick="prevStep(2)">Back</button>
+        <button type="button" onclick="nextStep(4)">Next</button>
+      </div>
+
+      <!-- Step 4: Submit -->
+      <div class="step hidden" id="step4">
+        <h3>Review & Submit</h3>
+        <button type="button" onclick="prevStep(3)">Back</button>
+        <button type="button" onclick="submitRegistration()">Submit</button>
+      </div>
+
+    </form>
+    <div id="registerMessage" class="message"></div>
+  </div>
+
+  <script src="register.js" defer></script>
+</body>
+</html>

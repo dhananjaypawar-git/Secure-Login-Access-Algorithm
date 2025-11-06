@@ -1,0 +1,150 @@
+/* ---------- REGISTRATION PAGE STYLES ---------- */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 10px;
+  width: 420px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Step containers */
+.step {
+  display: block;
+}
+
+.step.hidden {
+  display: none;
+}
+
+/* Inputs */
+form label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #444;
+}
+
+form input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.2s;
+}
+
+form input:focus {
+  border-color: #28a745;
+}
+
+/* Buttons */
+button {
+  padding: 10px 15px;
+  margin-top: 15px;
+  background: #28a745;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #1e7e34;
+}
+
+.message {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: red;
+}
+
+/* Questions container */
+#questionsContainer {
+  margin-top: 10px;
+}
+
+.question-item {
+  margin-bottom: 12px;
+}
+
+.question-item label {
+  font-size: 13px;
+  color: #333;
+  display: block;
+}
+
+.question-item input {
+  width: 100%;
+  margin-top: 5px;
+}
+
+/* Navigation buttons for questions */
+.question-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.btn-prev {
+  background: #6c757d;
+  color: white;
+}
+
+.btn-prev:hover {
+  background: #5a6268;
+}
+
+.btn-next {
+  background: #28a745;
+  color: white;
+}
+
+.btn-next:hover {
+  background: #1e7e34;
+}
+
+/* Allowed IPs */
+#ipList {
+  margin-bottom: 15px;
+}
+
+.ip-tag {
+  display: inline-block;
+  background: #e7f9ed;
+  border: 1px solid #28a745;
+  color: #28a745;
+  padding: 5px 8px;
+  border-radius: 15px;
+  font-size: 13px;
+  margin: 3px;
+  cursor: default;
+}
+
+.ip-tag .remove {
+  margin-left: 6px;
+  color: red;
+  font-weight: bold;
+  cursor: pointer;
+}

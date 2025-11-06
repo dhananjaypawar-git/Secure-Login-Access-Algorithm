@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard - Secure Login System</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Admin Dashboard</h2>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab-btn active" onclick="showSection('requests', event)">Requests Received</button>
+      <button class="tab-btn" onclick="showSection('allowed', event)">Allowed Users</button>
+      <button class="tab-btn" onclick="showSection('blocked', event)">Blocked Users</button>
+    </div>
+
+    <!-- Section 1: Requests -->
+    <section id="requests" class="tab-section">
+      <h3>Requests Received for Verification</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Contact</th>
+            <th>Aadhaar</th>
+            <th>Username</th>
+            <th>Allowed IPs</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="requestsTable">
+          <!-- Filled dynamically -->
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Section 2: Allowed Users -->
+    <section id="allowed" class="tab-section hidden">
+      <h3>Allowed Users</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Username</th>
+            <th>Allowed IPs</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="allowedTable">
+          <!-- Filled dynamically -->
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Section 3: Blocked Users -->
+    <section id="blocked" class="tab-section hidden">
+      <h3>Blocked Users / IPs</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>IP / Username</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="blockedTable">
+          <!-- Filled dynamically -->
+        </tbody>
+      </table>
+    </section>
+
+    <div id="adminMessage" class="message"></div>
+  </div>
+
+  <script src="admin.js" defer></script>
+</body>
+</html>
